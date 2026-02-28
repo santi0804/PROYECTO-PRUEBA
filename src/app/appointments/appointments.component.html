@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Reservas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <!-- Formulario para nueva cita -->
+  <ion-item>
+    <ion-input placeholder="Nueva cita..." #newAppt></ion-input>
+    <ion-button (click)="addAppointment(newAppt.value)">Agregar</ion-button>
+  </ion-item>
+
+  <!-- Lista de citas -->
+  <ion-list>
+    <ion-item *ngFor="let appt of appointments">
+      <ion-label>
+        <h2 [class.completed]="appt.completed">{{ appt.title }}</h2>
+        <ion-textarea [(ngModel)]="appt.comment" placeholder="Comentario..."></ion-textarea>
+      </ion-label>
+
+      <ion-button size="small" (click)="toggleCompleted(appt)">
+        {{ appt.completed ? 'Reactivar' : 'Completar' }}
+      </ion-button>
+
+      <ion-button color="danger" size="small" (click)="deleteAppointment(appt)">
+        Cancelar
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>
