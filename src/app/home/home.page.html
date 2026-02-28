@@ -1,20 +1,37 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>
-      PRUEBA
-    </ion-title>
+    <ion-title>PROYECTO-PRUEBA</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
+  <!-- Header condensado para scroll -->
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+      <ion-title size="large">Inicio</ion-title>
     </ion-toolbar>
   </ion-header>
 
+  <!-- Tarjeta de bienvenida -->
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>¡Bienvenido!</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      Ahora podras editar tus opciones.
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button routerLink="/about" size="small" fill="outline" shape="round"> Acerca de </ion-button>
+
+  <!-- Contenedor adicional -->
   <div id="container">
     <strong>HOME</strong>
-    <p>Aqui la vista de la prueba <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <p>
+      Aquí herramientas de ayuda
+      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">
+        UI Components
+      </a>
+    </p>
   </div>
 </ion-content>
